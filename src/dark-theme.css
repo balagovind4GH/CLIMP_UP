@@ -1,0 +1,201 @@
+/* ==========================================================
+   DARK THEME FOR CLIMP_UP
+   ========================================================== */
+
+/* Root background */
+.root {
+    -fx-base: #0d1117;
+    -fx-background: #0d1117;
+    -fx-text-fill: #c9d1d9;
+    -fx-font-family: "Segoe UI", "Roboto", "Sans-Serif";
+}
+
+/* General labels */
+.label {
+    -fx-text-fill: #c9d1d9;
+    -fx-font-size: 13px;
+}
+
+/* Headings */
+.label {
+    -fx-font-weight: normal;
+}
+
+.label:focused,
+.label:hover {
+    -fx-text-fill: #ffffff;
+}
+
+/* Titles (manual style in code) */
+.label.title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: linear-gradient(to bottom right, #00c6ff, #0072ff);
+    -fx-text-fill: #0d1117;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #33d0ff, #229aff);
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom right, #0080ff, #0055cc);
+}
+
+/* TextFields */
+.text-field, .text-area {
+    -fx-background-color: #161b22;
+    -fx-text-fill: #e6edf3;
+    -fx-prompt-text-fill: #6e7681;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #00c6ff;
+}
+
+/* CheckBox and RadioButton */
+.check-box, .radio-button {
+    -fx-text-fill: #c9d1d9;
+}
+
+.check-box .box, .radio-button .radio {
+    -fx-border-color: #00c6ff;
+    -fx-border-width: 1;
+}
+
+.check-box:selected .mark, .radio-button:selected .dot {
+    -fx-background-color: #00c6ff;
+}
+
+/* ListView */
+.list-view {
+    -fx-background-color: #161b22;
+    -fx-control-inner-background: #161b22;
+    -fx-border-color: #30363d;
+}
+
+.list-cell {
+    -fx-text-fill: #c9d1d9;
+    -fx-background-color: transparent;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #21262d;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #00c6ff;
+    -fx-text-fill: #0d1117;
+}
+
+/* ScrollPane */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+.scroll-bar:vertical, .scroll-bar:horizontal {
+    -fx-background-color: #0d1117;
+}
+.thumb {
+    -fx-background-color: #30363d;
+}
+.thumb:hover {
+    -fx-background-color: #00c6ff;
+}
+
+/* TabPane */
+.tab-pane {
+    -fx-background-color: #0d1117;
+}
+.tab-header-background {
+    -fx-background-color: #161b22;
+    -fx-border-color: #30363d;
+}
+.tab {
+    -fx-background-color: #161b22;
+    -fx-text-base-color: #c9d1d9;
+}
+.tab:selected {
+    -fx-background-color: #00c6ff;
+    -fx-text-base-color: #0d1117;
+}
+
+/* TableView (if you use later) */
+.table-view {
+    -fx-background-color: #161b22;
+    -fx-control-inner-background: #161b22;
+    -fx-border-color: #30363d;
+}
+.table-row-cell:filled:selected {
+    -fx-background-color: #00c6ff;
+    -fx-text-fill: #0d1117;
+}
+
+/* Charts */
+.chart {
+    -fx-background-color: #161b22;
+    -fx-legend-visible: true;
+}
+.chart-plot-background {
+    -fx-background-color: #0d1117;
+}
+.chart-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.axis-label {
+    -fx-text-fill: #c9d1d9;
+}
+.axis {
+    -fx-tick-label-fill: #c9d1d9;
+}
+.chart-series-line {
+    -fx-stroke: #00c6ff;
+}
+.default-color0.chart-bar {
+    -fx-bar-fill: #00c6ff;
+}
+.default-color1.chart-bar {
+    -fx-bar-fill: #ff7b00;
+}
+
+/* Alerts / Dialogs */
+.dialog-pane {
+    -fx-background-color: #161b22;
+}
+.dialog-pane .label {
+    -fx-text-fill: #e6edf3;
+}
+.dialog-pane .button {
+    -fx-background-color: #00c6ff;
+    -fx-text-fill: #0d1117;
+}
+
+/* Sidebar Buttons (overridden inline, but fallback here) */
+.button.sidebar {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c9d1d9;
+}
+.button.sidebar:hover {
+    -fx-background-color: #00c6ff;
+    -fx-text-fill: #0d1117;
+}
+
+/* Misc */
+.tooltip {
+    -fx-background-color: #161b22;
+    -fx-text-fill: #e6edf3;
+    -fx-background-radius: 4;
+    -fx-border-color: #30363d;
+}

@@ -1,0 +1,12 @@
+.classpath
+.project
+.settings/
+.vscode/
+bin/
+*.class
+*.log
+*.tmp
+*.cache
+*~
+.DS_Store
+Thumbs.db
